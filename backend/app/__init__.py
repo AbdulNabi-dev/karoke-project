@@ -1,0 +1,1 @@
+"""SyncKaraoke AI backend package."""

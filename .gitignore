@@ -1,0 +1,32 @@
+# Dependencies & build outputs
+node_modules/
+.next/
+out/
+dist/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+backend/.env
+
+# Runtime storage (local user songs, stems, SQLite DB, model weights)
+storage/db/*
+storage/originals/*
+storage/stems/*
+storage/waveforms/*
+storage/models/*
+storage/tmp/*
+!storage/**/.gitkeep
+
+# macOS & editors
+.DS_Store
+.vscode/
+.idea/
+*.log
